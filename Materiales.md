@@ -7,3 +7,4 @@ Los Materiales: Son las materias primas transformadas mediante procesos físicos
 químicos, que son utilizados para fabricar productos. 
 Ejemplo de Materiales son los tableros de madera, el plástico, láminas de metal, los 
 materiales cerámicos, etc.
+
