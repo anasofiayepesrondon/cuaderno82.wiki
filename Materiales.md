@@ -8,3 +8,4 @@ químicos, que son utilizados para fabricar productos.
 Ejemplo de Materiales son los tableros de madera, el plástico, láminas de metal, los 
 materiales cerámicos, etc.
 
+![Screenshot_20240215-145723_OneDrive](https://github.com/anasofiayepesrondon/cuaderno82/assets/126509096/ab3d04b3-5887-46ef-aea2-a2a1d034014b)
