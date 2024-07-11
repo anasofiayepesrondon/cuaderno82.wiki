@@ -6,7 +6,7 @@
 
 4- ¿Que es el formato UNI y para que sirve?
 
-5- ¿Que es el formato iconte y para que sirve?
+5- ¿Que es el formato Icontec y para que sirve?
 
 6- ¿Que es la rotulación en dibujo técnico?
 
@@ -14,7 +14,7 @@
 
 8- ¿Que son las escalas en dibujo técnico?
 
-9- ¿consultar la simbología eléctrica?    
+9- consultar la simbología eléctrica    
 
 # SOLUCIÒN
 
@@ -28,11 +28,11 @@
 
 Cada tamaño posterior A (n) se obtiene reduciendo a la mitad en paralelo a sus lados más cortos. Por ejemplo, el A1 es la mitad del A0 en longitud y ancho.
 
-2- [Las normas ISO (Organización Internacional de Normalización) son un conjunto de estándares internacionales que establecen especificaciones y directrices para garantizar la calidad, seguridad, eficiencia, interoperabilidad y consistencia de productos, servicios y procesos en diversas industrias y sectores en todo el mundo]. [Estas normas se utilizan para certificar productos o servicios, entre otros, y ayudan a las empresas a mejorar su comportamiento ambiental, la satisfacción del cliente y la productividad]. Algunas de las normas ISO más utilizadas incluyen:
+2- Las normas ISO (Organización Internacional de Normalización) son un conjunto de estándares internacionales que establecen especificaciones y directrices para garantizar la calidad, seguridad, eficiencia, interoperabilidad y consistencia de productos, servicios y procesos en diversas industrias y sectores en todo el mundo. Estas normas se utilizan para certificar productos o servicios, entre otros, y ayudan a las empresas a mejorar su comportamiento ambiental, la satisfacción del cliente y la productividad. Algunas de las normas ISO más utilizadas incluyen:
 
-ISO 9001: Esta norma se centra en el enfoque de las empresas hacia el cliente para ofrecer productos y servicios de mayor calidad. [Ayuda a controlar la calidad en todos los procesos y aumenta la competitividad].
-[Normas de Gestión Ambiental: Estas normas afectan todos los aspectos de la gestión de una organización en sus responsabilidades ambientales, mejorando el comportamiento ambiental y las oportunidades de beneficio económico]
-[En resumen, las normas ISO son herramientas valiosas para garantizar la calidad y eficiencia en diversos ámbitos empresariales y de producción]
+ISO 9001: Esta norma se centra en el enfoque de las empresas hacia el cliente para ofrecer productos y servicios de mayor calidad. Ayuda a controlar la calidad en todos los procesos y aumenta la competitividad.
+Normas de Gestión Ambiental: Estas normas afectan todos los aspectos de la gestión de una organización en sus responsabilidades ambientales, mejorando el comportamiento ambiental y las oportunidades de beneficio económico
+En resumen, las normas ISO son herramientas valiosas para garantizar la calidad y eficiencia en diversos ámbitos empresariales y de producción
 
 3- Las Normas UNE (acrónimo de U na N orma E spañola) son un conjunto de normas, normas experimentales e informes creados en los Comités Técnicos de Normalización (CTN) de la Asociación Española de Normalización (UNE). Antes se conocía como AENOR. A continuación, te explico más sobre ellas:
 
@@ -70,7 +70,7 @@ La fecha de publicación de la norma nacional (UNE) puede diferir de la norma eu
 
 En resumen, las Normas UNE proporcionan especificaciones técnicas y contribuyen a mejorar el desempeño de empresas, productos y servicios, aunque no son de obligatorio cumplimiento.
 
-4- El Formato en la Informática se refiere a la estructura y disposición de datos digitales, determinando cómo se almacenan, transmiten, presentan y procesan. [Es esencial para la comprensión y manipulación de información en sistemas informáticos y aplicaciones]. Algunos ejemplos de formatos en informática incluyen:
+4- El Formato en la Informática se refiere a la estructura y disposición de datos digitales, determinando cómo se almacenan, transmiten, presentan y procesan. Es esencial para la comprensión y manipulación de información en sistemas informáticos y aplicaciones. Algunos ejemplos de formatos en informática incluyen:
 
 PDF (Portable Document Format) para documentos.
 
@@ -80,4 +80,22 @@ MP3 (MPEG-1 Audio Layer 3) para audio.
 
 CSV (Comma-Separated Values) para datos tabulares.
 
-[Elegir el formato adecuado al trabajar con datos es crucial para garantizar la compatibilidad entre sistemas, la integridad de los datos y la eficiencia en la transmisión y el procesamiento de información]. Además, el formato también es importante en la seguridad de datos, ya que permite estandarizar cómo se almacenan y transmiten los datos, facilitando la detección de anomalías y la protección contra amenazas cibernéticas. [En resumen, el formato en tecnología es fundamental para una experiencia informática coherente y segura]
+Elegir el formato adecuado al trabajar con datos es crucial para garantizar la compatibilidad entre sistemas, la integridad de los datos y la eficiencia en la transmisión y el procesamiento de información. Además, el formato también es importante en la seguridad de datos, ya que permite estandarizar cómo se almacenan y transmiten los datos, facilitando la detección de anomalías y la protección contra amenazas cibernéticas. En resumen, el formato en tecnología es fundamental para una experiencia informática coherente y segura.
+
+5- El Formato ICONTEC se refiere a unas reglas estructuradas para la realización de informes, ensayos, trabajos, investigaciones y otros documentos. Estas normas establecen pautas para la presentación e implantan formatos estándares para la entrega final. Al igual que las normas APA, se utilizan para unificar los trabajos escritos, asegurando calidad, redacción, estructura y estética. El ICONTEC es el Instituto Colombiano de Normas Técnicas y Certificación, un organismo que establece normas de calidad para actividades empresariales y profesionales en Colombia.
+
+6- La rotulación en dibujo técnico se refiere a la técnica que se utiliza para dibujar letras, números y símbolos con el objetivo de identificar y explicar la información que se representa en el dibujo. En otras palabras, es la escritura que acompaña al dibujo técnico y se dispone de manera clara y legible para evitar confusiones. Además, la rotulación puede ser un complemento estético del documento o dibujo. Las normas establecen pautas sobre la forma y proporciones de las letras utilizadas en la rotulación.
+
+7- La acotación en dibujo técnico es la representación de las dimensiones y otras características de un objeto en un dibujo. Además de las dimensiones, la acotación también incluye información adicional, como distancias, materiales y referencias. Se utiliza líneas, símbolos, figuras y notas para lograrlo. En resumen, la acotación permite comunicar de manera clara y precisa las medidas y detalles de un objeto en el contexto de la tecnología y el diseño.
+
+8- La escala en dibujo técnico es la relación matemática que existe entre las dimensiones reales de un objeto y su representación en el papel. [En otras palabras, nos permite reducir o ampliar las medidas de un objeto para que se ajusten al espacio disponible en el dibujo. [Las escalas son esenciales en la planificación y construcción de estructuras, ya que permiten trabajar con las dimensiones adecuadas y lograr eficiencia en los flujos de trabajo]. Existen tres tipos de escalas en dibujo técnico:
+
+Escala de Reducción: Se utiliza cuando el objeto en el dibujo es menor que en la realidad. Los objetos se representan más pequeños que su tamaño real.
+
+Escala de Ampliación: Se emplea cuando se necesita dibujar un objeto más grande que su tamaño real.
+
+Escala 1:1 (o Escala Real): En este caso, el dibujo tiene las mismas dimensiones que el objeto en la realidad.
+
+Para determinar la escala adecuada, se definen dos números que indican la relación entre el dibujo y la realidad. Por ejemplo, una escala 1:50 significa que una unidad en el dibujo equivale a 50 unidades en la realidad. Así, podemos representar objetos de manera proporcional y comprensible.
+
+9- La simbología eléctrica es un conjunto de símbolos utilizados en el dibujo de circuitos eléctricos o electrónicos. Estos símbolos representan componentes, dispositivos o aparatos conectados en un circuito. Al usar símbolos en lugar de los nombres reales de los componentes, los diagramas se vuelven más fáciles de leer y entender.
