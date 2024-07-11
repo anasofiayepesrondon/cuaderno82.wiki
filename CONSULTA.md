@@ -28,7 +28,12 @@
 
 Cada tamaño posterior A (n) se obtiene reduciendo a la mitad en paralelo a sus lados más cortos. Por ejemplo, el A1 es la mitad del A0 en longitud y ancho.
 
-https://th.bing.com/th/id/R.a2eb76633f315f1502072ff038a0707f?rik=DcOa%2fNSOkT11Sg&riu=http%3a%2f%2fwww.diligent.es%2fwp-content%2fuploads%2f2014%2f05%2fformatos-papel-DIN.jpg&ehk=R5DtN9f6M4BvGmpXnBQ1k1khSM6J0XDEYg9MIay3tZg%3d&risl=&pid=ImgRaw&r=0
+[A2: 420 x 594 mm 
+
+Cada tamaño posterior A (n) se obtiene reduciendo a la mitad en paralelo a sus lados más cortos. Por ejemplo, el A1 es la mitad del A0 en longitud y ancho.
+
+![image](https://github.com/anasofiayepesrondon/cuaderno82/assets/126509096/1c5ae066-9cf8-46c4-8177-1b386c685bde)
+
 
 2- Las normas ISO (Organización Internacional de Normalización) son un conjunto de estándares internacionales que establecen especificaciones y directrices para garantizar la calidad, seguridad, eficiencia, interoperabilidad y consistencia de productos, servicios y procesos en diversas industrias y sectores en todo el mundo. Estas normas se utilizan para certificar productos o servicios, entre otros, y ayudan a las empresas a mejorar su comportamiento ambiental, la satisfacción del cliente y la productividad. Algunas de las normas ISO más utilizadas incluyen:
 
