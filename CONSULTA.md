@@ -39,13 +39,16 @@ Cada tamaño posterior A (n) se obtiene reduciendo a la mitad en paralelo a sus 
 
 ISO 9001: Esta norma se centra en el enfoque de las empresas hacia el cliente para ofrecer productos y servicios de mayor calidad. Ayuda a controlar la calidad en todos los procesos y aumenta la competitividad.
 Normas de Gestión Ambiental: Estas normas afectan todos los aspectos de la gestión de una organización en sus responsabilidades ambientales, mejorando el comportamiento ambiental y las oportunidades de beneficio económico
-En resumen, las normas ISO son herramientas valiosas para garantizar la calidad y eficiencia en diversos ámbitos empresariales y de producción
+En resumen, las normas ISO son herramientas valiosas para garantizar la calidad y eficiencia en diversos ámbitos empresariales y de producción.
+
 
 3- Las Normas UNE (acrónimo de U na N orma E spañola) son un conjunto de normas, normas experimentales e informes creados en los Comités Técnicos de Normalización (CTN) de la Asociación Española de Normalización (UNE). Antes se conocía como AENOR. A continuación, te explico más sobre ellas:
 
 Tipos de documentos normativos UNE:
 
-Normas: Son un pilar fundamental de la Infraestructura de la calidad. Pueden ser documentos netamente nacionales o adopciones de documentos europeos o internacionales.
+Normas: Son un pilar fundamental de la Infraestructura de la calidad. Pueden ser documentos netamente nacionales o adopciones de documentos euro
+![image](https://github.com/anasofiayepesrondon/cuaderno82/assets/126509096/4c6ac0ac-37a9-420e-9539-acb6877c494e)
+peos o internacionales.
 
 Normas Experimentales: Estas normas están en fase de prueba y evaluación.
 
