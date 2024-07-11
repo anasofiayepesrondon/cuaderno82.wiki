@@ -37,19 +37,35 @@ ISO 9001: Esta norma se centra en el enfoque de las empresas hacia el cliente pa
 3- Las Normas UNE (acrónimo de U na N orma E spañola) son un conjunto de normas, normas experimentales e informes creados en los Comités Técnicos de Normalización (CTN) de la Asociación Española de Normalización (UNE). Antes se conocía como AENOR. A continuación, te explico más sobre ellas:
 
 Tipos de documentos normativos UNE:
+
 Normas: Son un pilar fundamental de la Infraestructura de la calidad. Pueden ser documentos netamente nacionales o adopciones de documentos europeos o internacionales.
+
 Normas Experimentales: Estas normas están en fase de prueba y evaluación.
+
 Informes: Proporcionan información técnica sobre un tema específico y pueden incluir recomendaciones.
+
 Codificación de las Normas UNE:
+
 Las normas UNE se numeran siguiendo una estructura general. Por ejemplo, la Norma UNE 199191:2013 se desglosa así:
+
 Código 1: referencia al CTN que redacta la norma (entre uno y tres dígitos).
+
 Código 2: número de norma emitida por dicho comité (tres dígitos).
+
 Año: año de publicación de la norma UNE (cuatro dígitos).
+
 Adopción de normas europeas o internacionales:
+
 Si se trata de una adopción nacional de una norma europea o internacional, se añade el prefijo “UNE-” a la codificación. Por ejemplo:
+
 Norma UNE-EN 15804:2012 (adopción de la norma europea EN 15804:2012).
+
 Norma UNE-EN ISO 9001:2015 (adopción de la norma europea + internacional ISO 9001).
+
 Proceso de elaboración:
+
 Las normas UNE se crean mediante un proceso consensuado y abierto, permitiendo que cualquier persona emita opiniones o comentarios.
+
 [La fecha de publicación de la norma nacional (UNE) puede diferir de la norma europea o internacional debido al plazo para su traducción].
+
 [En resumen, las Normas UNE proporcionan especificaciones técnicas y contribuyen a mejorar el desempeño de empresas, productos y servicios, aunque no son de obligatorio cumplimiento]
