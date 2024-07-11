@@ -14,7 +14,7 @@
 
 8- ¿Que son las escalas en dibujo técnico?
 
-9- consultar la simbología eléctrica    
+9- consultar la simbología eléctrica.    
 
 # SOLUCIÒN
 
