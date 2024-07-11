@@ -66,6 +66,18 @@ Proceso de elaboración:
 
 Las normas UNE se crean mediante un proceso consensuado y abierto, permitiendo que cualquier persona emita opiniones o comentarios.
 
-[La fecha de publicación de la norma nacional (UNE) puede diferir de la norma europea o internacional debido al plazo para su traducción].
+La fecha de publicación de la norma nacional (UNE) puede diferir de la norma europea o internacional debido al plazo para su traducción.
 
-[En resumen, las Normas UNE proporcionan especificaciones técnicas y contribuyen a mejorar el desempeño de empresas, productos y servicios, aunque no son de obligatorio cumplimiento]
+En resumen, las Normas UNE proporcionan especificaciones técnicas y contribuyen a mejorar el desempeño de empresas, productos y servicios, aunque no son de obligatorio cumplimiento.
+
+4- El Formato en la Informática se refiere a la estructura y disposición de datos digitales, determinando cómo se almacenan, transmiten, presentan y procesan. [Es esencial para la comprensión y manipulación de información en sistemas informáticos y aplicaciones]. Algunos ejemplos de formatos en informática incluyen:
+
+PDF (Portable Document Format) para documentos.
+
+JPEG (Joint Photographic Experts Group) para imágenes.
+
+MP3 (MPEG-1 Audio Layer 3) para audio.
+
+CSV (Comma-Separated Values) para datos tabulares.
+
+[Elegir el formato adecuado al trabajar con datos es crucial para garantizar la compatibilidad entre sistemas, la integridad de los datos y la eficiencia en la transmisión y el procesamiento de información]. Además, el formato también es importante en la seguridad de datos, ya que permite estandarizar cómo se almacenan y transmiten los datos, facilitando la detección de anomalías y la protección contra amenazas cibernéticas. [En resumen, el formato en tecnología es fundamental para una experiencia informática coherente y segura]
