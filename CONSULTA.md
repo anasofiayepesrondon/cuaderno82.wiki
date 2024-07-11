@@ -21,8 +21,11 @@
 1- Los formatos DIN se dividen en cinco series: A, B, C, D y E. Cada serie contiene varios tamaños numerados. El número de referencia en los formatos DIN es el “0”, y a partir de este se calculan las medidas del resto de formatos. Por ejemplo, los tamaños de papel de la serie A son ampliamente utilizados y están definidos por la norma ISO 216. Aquí están las dimensiones en milímetros de algunos tamaños de papel de la serie A:
 
 [A0: 841 x 1189 mm 
+
 [A1: 594 x 841 mm 
+
 [A2: 420 x 594 mm 
+
 Cada tamaño posterior A (n) se obtiene reduciendo a la mitad en paralelo a sus lados más cortos. Por ejemplo, el A1 es la mitad del A0 en longitud y ancho.
 
 2- [Las normas ISO (Organización Internacional de Normalización) son un conjunto de estándares internacionales que establecen especificaciones y directrices para garantizar la calidad, seguridad, eficiencia, interoperabilidad y consistencia de productos, servicios y procesos en diversas industrias y sectores en todo el mundo]. [Estas normas se utilizan para certificar productos o servicios, entre otros, y ayudan a las empresas a mejorar su comportamiento ambiental, la satisfacción del cliente y la productividad]. Algunas de las normas ISO más utilizadas incluyen:
