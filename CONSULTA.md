@@ -92,6 +92,8 @@ MP3 (MPEG-1 Audio Layer 3) para audio.
 CSV (Comma-Separated Values) para datos tabulares.
 
 Elegir el formato adecuado al trabajar con datos es crucial para garantizar la compatibilidad entre sistemas, la integridad de los datos y la eficiencia en la transmisión y el procesamiento de información. Además, el formato también es importante en la seguridad de datos, ya que permite estandarizar cómo se almacenan y transmiten los datos, facilitando la detección de anomalías y la protección contra amenazas cibernéticas. En resumen, el formato en tecnología es fundamental para una experiencia informática coherente y segura.
+![image](https://github.com/user-attachments/assets/771c3a6a-2896-42eb-8c89-849f527863de)
+
 
 5- El Formato ICONTEC se refiere a unas reglas estructuradas para la realización de informes, ensayos, trabajos, investigaciones y otros documentos. Estas normas establecen pautas para la presentación e implantan formatos estándares para la entrega final. Al igual que las normas APA, se utilizan para unificar los trabajos escritos, asegurando calidad, redacción, estructura y estética. El ICONTEC es el Instituto Colombiano de Normas Técnicas y Certificación, un organismo que establece normas de calidad para actividades empresariales y profesionales en Colombia.
 
