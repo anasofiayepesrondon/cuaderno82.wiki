@@ -81,6 +81,9 @@ La fecha de publicación de la norma nacional (UNE) puede diferir de la norma eu
 
 En resumen, las Normas UNE proporcionan especificaciones técnicas y contribuyen a mejorar el desempeño de empresas, productos y servicios, aunque no son de obligatorio cumplimiento.
 
+![image](https://github.com/user-attachments/assets/8d6c4a1a-75df-447e-9edd-bd21948d1c2c)
+
+
 4- El Formato en la Informática se refiere a la estructura y disposición de datos digitales, determinando cómo se almacenan, transmiten, presentan y procesan. Es esencial para la comprensión y manipulación de información en sistemas informáticos y aplicaciones. Algunos ejemplos de formatos en informática incluyen:
 
 PDF (Portable Document Format) para documentos.
@@ -93,10 +96,13 @@ CSV (Comma-Separated Values) para datos tabulares.
 
 Elegir el formato adecuado al trabajar con datos es crucial para garantizar la compatibilidad entre sistemas, la integridad de los datos y la eficiencia en la transmisión y el procesamiento de información. Además, el formato también es importante en la seguridad de datos, ya que permite estandarizar cómo se almacenan y transmiten los datos, facilitando la detección de anomalías y la protección contra amenazas cibernéticas. En resumen, el formato en tecnología es fundamental para una experiencia informática coherente y segura.
 
-![image](https://github.com/user-attachments/assets/771c3a6a-2896-42eb-8c89-849f527863de)
+![image](https://github.com/user-attachments/assets/773fea7a-259a-4b93-9d7d-94ffa9f426d8)
 
 
 5- El Formato ICONTEC se refiere a unas reglas estructuradas para la realización de informes, ensayos, trabajos, investigaciones y otros documentos. Estas normas establecen pautas para la presentación e implantan formatos estándares para la entrega final. Al igual que las normas APA, se utilizan para unificar los trabajos escritos, asegurando calidad, redacción, estructura y estética. El ICONTEC es el Instituto Colombiano de Normas Técnicas y Certificación, un organismo que establece normas de calidad para actividades empresariales y profesionales en Colombia.
+
+![image](https://github.com/user-attachments/assets/00ffb189-6ffe-4d31-b996-3aa46f4e2595)
+
 
 6- La rotulación en dibujo técnico se refiere a la técnica que se utiliza para dibujar letras, números y símbolos con el objetivo de identificar y explicar la información que se representa en el dibujo. En otras palabras, es la escritura que acompaña al dibujo técnico y se dispone de manera clara y legible para evitar confusiones. Además, la rotulación puede ser un complemento estético del documento o dibujo. Las normas establecen pautas sobre la forma y proporciones de las letras utilizadas en la rotulación.
 
@@ -104,6 +110,9 @@ Elegir el formato adecuado al trabajar con datos es crucial para garantizar la c
 
 
 7- La acotación en dibujo técnico es la representación de las dimensiones y otras características de un objeto en un dibujo. Además de las dimensiones, la acotación también incluye información adicional, como distancias, materiales y referencias. Se utiliza líneas, símbolos, figuras y notas para lograrlo. En resumen, la acotación permite comunicar de manera clara y precisa las medidas y detalles de un objeto en el contexto de la tecnología y el diseño.
+
+![image](https://github.com/user-attachments/assets/85e18f98-87f9-41a5-a5ec-2dece81b7de8)
+
 
 8- La escala en dibujo técnico es la relación matemática que existe entre las dimensiones reales de un objeto y su representación en el papel. [En otras palabras, nos permite reducir o ampliar las medidas de un objeto para que se ajusten al espacio disponible en el dibujo. [Las escalas son esenciales en la planificación y construcción de estructuras, ya que permiten trabajar con las dimensiones adecuadas y lograr eficiencia en los flujos de trabajo]. Existen tres tipos de escalas en dibujo técnico:
 
