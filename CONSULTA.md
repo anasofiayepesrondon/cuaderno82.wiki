@@ -1,12 +1,12 @@
 1- ¿Que son los formatos DIM, A0, A1 y A2?
 
-2- ¿Que es la norma H ISO y para que son?
+2- ¿Que es la norma H ISO y para qué son?
 
-3- ¿Que es el formato UNE y para que sirve?
+3- ¿Que es el formato UNE y para qué sirve?
 
-4- ¿Que es el formato UNI y para que sirve?
+4- ¿Que es el formato UNI y para qué sirve?
 
-5- ¿Que es el formato Icontec y para que sirve?
+5- ¿Que es el formato Icontec y para qué sirve?
 
 6- ¿Que es la rotulación en dibujo técnico?
 
@@ -96,6 +96,9 @@ Elegir el formato adecuado al trabajar con datos es crucial para garantizar la c
 5- El Formato ICONTEC se refiere a unas reglas estructuradas para la realización de informes, ensayos, trabajos, investigaciones y otros documentos. Estas normas establecen pautas para la presentación e implantan formatos estándares para la entrega final. Al igual que las normas APA, se utilizan para unificar los trabajos escritos, asegurando calidad, redacción, estructura y estética. El ICONTEC es el Instituto Colombiano de Normas Técnicas y Certificación, un organismo que establece normas de calidad para actividades empresariales y profesionales en Colombia.
 
 6- La rotulación en dibujo técnico se refiere a la técnica que se utiliza para dibujar letras, números y símbolos con el objetivo de identificar y explicar la información que se representa en el dibujo. En otras palabras, es la escritura que acompaña al dibujo técnico y se dispone de manera clara y legible para evitar confusiones. Además, la rotulación puede ser un complemento estético del documento o dibujo. Las normas establecen pautas sobre la forma y proporciones de las letras utilizadas en la rotulación.
+
+![image](https://github.com/user-attachments/assets/e601e4ac-4f13-4e2f-a6a3-112b83376238)
+
 
 7- La acotación en dibujo técnico es la representación de las dimensiones y otras características de un objeto en un dibujo. Además de las dimensiones, la acotación también incluye información adicional, como distancias, materiales y referencias. Se utiliza líneas, símbolos, figuras y notas para lograrlo. En resumen, la acotación permite comunicar de manera clara y precisa las medidas y detalles de un objeto en el contexto de la tecnología y el diseño.
 
