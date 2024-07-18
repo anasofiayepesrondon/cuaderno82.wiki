@@ -124,4 +124,9 @@ Escala 1:1 (o Escala Real): En este caso, el dibujo tiene las mismas dimensiones
 
 Para determinar la escala adecuada, se definen dos números que indican la relación entre el dibujo y la realidad. Por ejemplo, una escala 1:50 significa que una unidad en el dibujo equivale a 50 unidades en la realidad. Así, podemos representar objetos de manera proporcional y comprensible.
 
+![image](https://github.com/user-attachments/assets/8b778589-08d8-4e2f-82f0-f516b1ac7486)
+
+
 9- La simbología eléctrica es un conjunto de símbolos utilizados en el dibujo de circuitos eléctricos o electrónicos. Estos símbolos representan componentes, dispositivos o aparatos conectados en un circuito. Al usar símbolos en lugar de los nombres reales de los componentes, los diagramas se vuelven más fáciles de leer y entender.
+
+![image](https://github.com/user-attachments/assets/4fd39253-df3a-4886-aa67-2687b8d19a67)
